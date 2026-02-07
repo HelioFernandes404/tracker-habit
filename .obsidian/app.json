@@ -1,0 +1,12 @@
+{
+  "promptDelete": false,
+  "propertiesInDocument": "visible",
+  "dailyNotes": {
+    "folder": "Daily",
+    "template": "Templates/Daily Habit",
+    "format": "DD-MM-YYYY"
+  },
+  "templatePlugin": {
+    "folderLocation": "Templates"
+  }
+}

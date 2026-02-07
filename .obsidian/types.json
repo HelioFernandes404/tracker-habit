@@ -1,0 +1,21 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "date": "date",
+    "agua_litros": "number",
+    "exercicio_min": "number",
+    "sono_horas": "number",
+    "alimentacao_saudavel": "checkbox",
+    "estudo_min": "number",
+    "curriculos_enviados": "number",
+    "planejamento_feito": "checkbox",
+    "horas_trabalhadas": "number",
+    "meditacao": "checkbox",
+    "leitura_min": "number",
+    "diario_escrito": "checkbox",
+    "cama_arrumada": "checkbox",
+    "revisao_financeira": "checkbox"
+  }
+}
