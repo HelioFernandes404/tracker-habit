@@ -15,7 +15,8 @@ TABLE WITHOUT ID
   default(sono_horas, "—") as "😴 Sono (h)",
   default(exercicio_min, "—") as "🏃 Exercício",
   choice(alimentacao_saudavel, "✅", "—") as "🥗 Alimentação",
-  choice(meditacao, "✅", "—") as "🧘 Meditação"
+  choice(oracao_matinal, "✅", "—") as "🙏 Oração AM",
+  choice(oracao_noturna, "✅", "—") as "🌙 Oração PM"
 FROM "Daily"
 WHERE date AND date <= date(today) AND date >= date(today) - dur(6 d)
 SORT date DESC
@@ -46,8 +47,7 @@ SORT date DESC
 TABLE WITHOUT ID
   file.link as "Dia",
   choice(diario_escrito, "✅", "—") as "📝 Diário",
-  choice(cama_arrumada, "✅", "—") as "🛏️ Cama",
-  choice(revisao_financeira, "✅", "—") as "💰 Finanças"
+  choice(cama_arrumada, "✅", "—") as "🛏️ Cama"
 FROM "Daily"
 WHERE date AND date <= date(today) AND date >= date(today) - dur(6 d)
 SORT date DESC

@@ -1,8 +1,19 @@
-# Obsidian
+# Obsidian - workspace e cache (muda a cada sessão)
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/cache
+
+# Plugins - dados de runtime (não config)
 .obsidian/plugins/*/data.json
 .trash/
+
+# Dados pessoais (não subir)
+Daily/
+estudos/Notas/
+estudos/Fontes/
+estudos/IA Sessions/
+fintaxx/
 
 # Sistema
 .DS_Store

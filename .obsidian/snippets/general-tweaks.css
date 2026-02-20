@@ -1,0 +1,36 @@
+/* ═══════════════════════════════════════════════
+   GENERAL TWEAKS
+   ═══════════════════════════════════════════════ */
+
+/* Properties mais compactas */
+.metadata-container {
+  font-size: 0.9em;
+}
+
+.metadata-property-key {
+  min-width: 140px;
+}
+
+/* Callouts mais limpos */
+.callout {
+  margin-bottom: 0.8em;
+}
+
+/* Headings com mais espaço */
+.markdown-rendered h2 {
+  margin-top: 1.2em;
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 0.3em;
+}
+
+/* Checkbox maior e mais fácil de clicar */
+.task-list-item-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* Tabelas dentro de callouts - texto menor */
+.callout table {
+  font-size: 0.88em;
+}

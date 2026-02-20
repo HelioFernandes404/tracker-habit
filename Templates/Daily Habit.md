@@ -1,28 +1,42 @@
 ---
-date: {{date:DD-MM-YYYY}}
+date: <% tp.date.now("YYYY-MM-DD") %>
 agua_litros: 0
 exercicio_min: 0
 sono_horas: 0
 alimentacao_saudavel: false
+oracao_matinal: false
+oracao_noturna: false
 estudo_min: 0
+horas_trabalhadas: 0
+leitura_min: 0
 curriculos_enviados: 0
 planejamento_feito: false
-horas_trabalhadas: 0
-meditacao: false
-leitura_min: 0
 diario_escrito: false
 cama_arrumada: false
-revisao_financeira: false
+tags: [daily]
+cssclasses: [daily, <% tp.date.now("dddd") %>, page-manila]
 ---
 
-## Notas
+## 📋 TO-DO DO DIA
+- [ ] <% tp.file.cursor(1) %>
 
-## To-do
-- [ ]
+> [!abstract]+ 🎓 ESTUDOS DE HOJE
+> **Assunto estudado:**
+> **Notas linkadas:**
+> **Tempo:** `=this.estudo_min` min
+> **Link para nota de estudo:**
+>
+> ### Sessões de IA do dia
+> ```dataview
+> LIST
+> FROM "estudos/IA Sessions"
+> WHERE data = this.file.name
+> ```
 
-## Daily
-### O que fiz ontem
+> [!note]+ 📖 STANDUP PESSOAL
+> **Ontem fiz:**
+> **Hoje vou fazer:**
+> **Bloqueios:**
 
-### O que vou fazer hoje
-
-### Bloqueios
+> [!tip]+ 📝 NOTAS LIVRES
+>

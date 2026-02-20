@@ -4,7 +4,7 @@
   "dailyNotes": {
     "folder": "Daily",
     "template": "Templates/Daily Habit",
-    "format": "DD-MM-YYYY"
+    "format": "YYYY-MM-DD"
   },
   "templatePlugin": {
     "folderLocation": "Templates"

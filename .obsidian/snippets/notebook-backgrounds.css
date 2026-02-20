@@ -1,0 +1,345 @@
+/*------------------------------------------------------------------------------
+              Notebook Background Color Schemes
+              Base: CyanVoxel v2.2.3 + Custom pages
+------------------------------------------------------------------------------*/
+
+:root {
+  /* Pen Colors */
+  --pen-white: #edf1fc;
+  --pen-gray: #5f5d58;
+  --pen-black: #26241f;
+  --pen-red: #e14a49;
+  --pen-green: #15b64f;
+  --pen-blue: #3f76ed;
+  --pen-light-blue: #54b6f8;
+  --pen-purple: #9b4ff0;
+  --pen-orange: #e87d2f;
+  --pen-pink: #e84393;
+  --pen-teal: #00b894;
+  --pen-brown: #6d4c41;
+  --neutral-pen-black: #272727;
+
+  /* Page Colors */
+  --page-white: #ffffff;
+  --page-manila: #f3deaf;
+  --page-blue: #3f76ed;
+  --page-cream: #fdf6e3;
+  --page-rose: #fff0f0;
+  --page-mint: #f0fff4;
+  --page-lavender: #f3f0ff;
+  --page-sky: #f0f8ff;
+  --page-peach: #fff5ee;
+  --page-lemon: #fffff0;
+  --page-slate: #2d3436;
+  --page-midnight: #1a1a2e;
+  --page-forest: #1b2a1b;
+  --page-wine: #2c1320;
+  --page-mocha: #3e2723;
+  --page-ocean: #0d1b2a;
+
+  --grid-size: 32px;
+}
+
+.recolor-images img { filter: var(--image-effect); }
+
+/* ═══════════════════════════════════════════════════════════════
+   BASE - Estilos compartilhados por todas as pages
+   ═══════════════════════════════════════════════════════════════ */
+.page-manila, .page-white, .page-blueprint,
+.page-cream, .page-rose, .page-mint, .page-lavender,
+.page-sky, .page-peach, .page-lemon,
+.page-slate, .page-midnight, .page-forest,
+.page-wine, .page-mocha, .page-ocean {
+  --text-normal: var(--accent-color);
+  --text-muted: var(--accent-color);
+  --text-faint: var(--accent-color-trans);
+  --h1-color: var(--accent-color);
+  --h2-color: var(--accent-color);
+  --h3-color: var(--accent-color);
+  --h4-color: var(--accent-color);
+  --h5-color: var(--accent-color);
+  --h6-color: var(--accent-color);
+  --link-color: var(--pen-blue);
+  --link-color-hover: var(--pen-light-blue);
+  --link-unresolved-color: var(--pen-red);
+  --hr-color: var(--accent-color);
+  --blockquote-border-color: var(--accent-color);
+  --embed-border-left: 2px solid var(--accent-color);
+  --collapse-icon-color-collapsed: var(--accent-color);
+  --checkbox-color: var(--accent-color);
+  --checkbox-marker-color: var(--page-color);
+  --checkbox-color-hover: var(--accent-color-trans);
+  --checkbox-border-color: var(--accent-color);
+  --checklist-done-color: var(--accent-color);
+  --list-marker-color: var(--accent-color);
+  --interactive-accent: var(--accent-color);
+  --metadata-label-text-color: var(--accent-color);
+  --metadata-input-text-color: var(--accent-color);
+  --tag-color: var(--accent-color);
+  --tag-background: var(--accent-color-trans);
+  --pill-cover-hover: color-mix(in srgb, var(--accent-color) 60%, transparent);
+  --background-modifier-border-focus: var(--accent-color);
+  --background-modifier-border: var(--accent-color-trans);
+  --background-modifier-hover: color-mix(in srgb, var(--accent-color) 60%, transparent);
+  --metadata-input-background-active: var(--accent-color-trans);
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+/* Force background override (AMOLED, dark themes, etc.) */
+.page-manila .markdown-preview-view, .page-manila .cm-editor, .page-manila .cm-scroller, .page-manila.markdown-preview-view, .page-manila .markdown-preview-section,
+.page-white .markdown-preview-view, .page-white .cm-editor, .page-white .cm-scroller, .page-white.markdown-preview-view, .page-white .markdown-preview-section,
+.page-blueprint .markdown-preview-view, .page-blueprint .cm-editor, .page-blueprint .cm-scroller, .page-blueprint.markdown-preview-view, .page-blueprint .markdown-preview-section,
+.page-cream .markdown-preview-view, .page-cream .cm-editor, .page-cream .cm-scroller, .page-cream.markdown-preview-view, .page-cream .markdown-preview-section,
+.page-rose .markdown-preview-view, .page-rose .cm-editor, .page-rose .cm-scroller, .page-rose.markdown-preview-view, .page-rose .markdown-preview-section,
+.page-mint .markdown-preview-view, .page-mint .cm-editor, .page-mint .cm-scroller, .page-mint.markdown-preview-view, .page-mint .markdown-preview-section,
+.page-lavender .markdown-preview-view, .page-lavender .cm-editor, .page-lavender .cm-scroller, .page-lavender.markdown-preview-view, .page-lavender .markdown-preview-section,
+.page-sky .markdown-preview-view, .page-sky .cm-editor, .page-sky .cm-scroller, .page-sky.markdown-preview-view, .page-sky .markdown-preview-section,
+.page-peach .markdown-preview-view, .page-peach .cm-editor, .page-peach .cm-scroller, .page-peach.markdown-preview-view, .page-peach .markdown-preview-section,
+.page-lemon .markdown-preview-view, .page-lemon .cm-editor, .page-lemon .cm-scroller, .page-lemon.markdown-preview-view, .page-lemon .markdown-preview-section,
+.page-slate .markdown-preview-view, .page-slate .cm-editor, .page-slate .cm-scroller, .page-slate.markdown-preview-view, .page-slate .markdown-preview-section,
+.page-midnight .markdown-preview-view, .page-midnight .cm-editor, .page-midnight .cm-scroller, .page-midnight.markdown-preview-view, .page-midnight .markdown-preview-section,
+.page-forest .markdown-preview-view, .page-forest .cm-editor, .page-forest .cm-scroller, .page-forest.markdown-preview-view, .page-forest .markdown-preview-section,
+.page-wine .markdown-preview-view, .page-wine .cm-editor, .page-wine .cm-scroller, .page-wine.markdown-preview-view, .page-wine .markdown-preview-section,
+.page-mocha .markdown-preview-view, .page-mocha .cm-editor, .page-mocha .cm-scroller, .page-mocha.markdown-preview-view, .page-mocha .markdown-preview-section,
+.page-ocean .markdown-preview-view, .page-ocean .cm-editor, .page-ocean .cm-scroller, .page-ocean.markdown-preview-view, .page-ocean .markdown-preview-section {
+  background-color: var(--page-color) !important;
+  color: var(--accent-color) !important;
+}
+
+.page-manila .metadata-container, .page-white .metadata-container, .page-blueprint .metadata-container,
+.page-cream .metadata-container, .page-rose .metadata-container, .page-mint .metadata-container,
+.page-lavender .metadata-container, .page-sky .metadata-container, .page-peach .metadata-container,
+.page-lemon .metadata-container, .page-slate .metadata-container, .page-midnight .metadata-container,
+.page-forest .metadata-container, .page-wine .metadata-container, .page-mocha .metadata-container,
+.page-ocean .metadata-container {
+  background-color: var(--page-color) !important;
+  color: var(--accent-color) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LIGHT PAGES
+   ═══════════════════════════════════════════════════════════════ */
+
+.page-manila {
+  --page-color: var(--page-manila);
+  --accent-color: var(--pen-black);
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-white {
+  --page-color: var(--page-white);
+  --accent-color: var(--neutral-pen-black);
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-cream {
+  --page-color: var(--page-cream);
+  --accent-color: var(--pen-black);
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-rose {
+  --page-color: var(--page-rose);
+  --accent-color: #5c2434;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-mint {
+  --page-color: var(--page-mint);
+  --accent-color: #1b4332;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-lavender {
+  --page-color: var(--page-lavender);
+  --accent-color: #3c2a6b;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-sky {
+  --page-color: var(--page-sky);
+  --accent-color: #1a3a5c;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-peach {
+  --page-color: var(--page-peach);
+  --accent-color: #5c3a1a;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+.page-lemon {
+  --page-color: var(--page-lemon);
+  --accent-color: #4a4a00;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: light;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   DARK PAGES
+   ═══════════════════════════════════════════════════════════════ */
+
+.page-blueprint {
+  --page-color: var(--page-blue);
+  --accent-color: var(--pen-white);
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: dark;
+  --link-color: color-mix(in srgb, var(--pen-light-blue) 60%, var(--pen-white));
+  --link-color-hover: color-mix(in srgb, var(--pen-light-blue) 20%, var(--pen-white));
+}
+.page-slate {
+  --page-color: var(--page-slate);
+  --accent-color: #dfe6e9;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: dark;
+}
+.page-midnight {
+  --page-color: var(--page-midnight);
+  --accent-color: #a8a8d8;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: dark;
+}
+.page-forest {
+  --page-color: var(--page-forest);
+  --accent-color: #a8d8a8;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: dark;
+}
+.page-wine {
+  --page-color: var(--page-wine);
+  --accent-color: #e8b4c8;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: dark;
+}
+.page-mocha {
+  --page-color: var(--page-mocha);
+  --accent-color: #d7ccc8;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: dark;
+}
+.page-ocean {
+  --page-color: var(--page-ocean);
+  --accent-color: #a8d8ea;
+  --accent-color-trans: color-mix(in srgb, var(--accent-color) 15%, transparent);
+  color-scheme: dark;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   GRID OVERLAY (combina com qualquer page)
+   ═══════════════════════════════════════════════════════════════ */
+
+.page-grid {
+  background-image: linear-gradient(
+      0deg, transparent 0px,
+      var(--accent-color-trans) 1px, var(--accent-color-trans) 2px,
+      transparent 3px
+    ),
+    linear-gradient(
+      90deg, transparent calc(var(--grid-size) - 3px),
+      var(--accent-color-trans) calc(var(--grid-size) - 2px),
+      var(--accent-color-trans) calc(var(--grid-size) - 1px),
+      transparent var(--grid-size)
+    );
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+/* Lined paper (horizontal lines only) */
+.page-lined {
+  background-image: linear-gradient(
+    0deg, transparent 0px,
+    var(--accent-color-trans) 1px, var(--accent-color-trans) 2px,
+    transparent 3px
+  );
+  background-size: 100% var(--grid-size);
+}
+
+/* Dotted paper */
+.page-dots {
+  background-image: radial-gradient(
+    circle, var(--accent-color-trans) 1px, transparent 1px
+  );
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   SVG & CODE
+   ═══════════════════════════════════════════════════════════════ */
+
+:is(.page-white, .page-manila, .page-blueprint, .page-cream,
+  .page-rose, .page-mint, .page-lavender, .page-sky, .page-peach,
+  .page-lemon, .page-slate, .page-midnight, .page-forest,
+  .page-wine, .page-mocha, .page-ocean,
+  .pen-white, .pen-blue, .pen-red, .pen-green,
+  .pen-black, .pen-gray, .pen-purple, .pen-orange,
+  .pen-pink, .pen-teal, .pen-brown) svg {
+  color: color-mix(in srgb, var(--accent-color) 60%, transparent);
+}
+
+:is(.page-white, .page-manila, .page-blueprint, .page-cream,
+  .page-rose, .page-mint, .page-lavender, .page-sky, .page-peach,
+  .page-lemon, .page-slate, .page-midnight, .page-forest,
+  .page-wine, .page-mocha, .page-ocean) :is(code, .HyperMD-codeblock, .cm-inline-code) {
+  --code-normal: var(--accent-color);
+  --code-background: color-mix(in srgb, var(--page-color) 80%, black) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   PEN COLORS (combinam com qualquer page)
+   ═══════════════════════════════════════════════════════════════ */
+
+.pen-white {
+  --accent-color: var(--pen-white);
+  --accent-color-trans: color-mix(in srgb, var(--pen-white) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-blue {
+  --accent-color: var(--pen-blue);
+  --accent-color-trans: color-mix(in srgb, var(--pen-blue) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-red {
+  --accent-color: var(--pen-red);
+  --accent-color-trans: color-mix(in srgb, var(--pen-red) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-green {
+  --accent-color: var(--pen-green);
+  --accent-color-trans: color-mix(in srgb, var(--pen-green) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-black {
+  --accent-color: var(--pen-black);
+  --accent-color-trans: color-mix(in srgb, var(--pen-black) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-gray {
+  --accent-color: var(--pen-gray);
+  --accent-color-trans: color-mix(in srgb, var(--pen-gray) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-purple {
+  --accent-color: var(--pen-purple);
+  --accent-color-trans: color-mix(in srgb, var(--pen-purple) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-orange {
+  --accent-color: var(--pen-orange);
+  --accent-color-trans: color-mix(in srgb, var(--pen-orange) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-pink {
+  --accent-color: var(--pen-pink);
+  --accent-color-trans: color-mix(in srgb, var(--pen-pink) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-teal {
+  --accent-color: var(--pen-teal);
+  --accent-color-trans: color-mix(in srgb, var(--pen-teal) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}
+.pen-brown {
+  --accent-color: var(--pen-brown);
+  --accent-color-trans: color-mix(in srgb, var(--pen-brown) 15%, transparent);
+  color: var(--accent-color); --hr-color: var(--accent-color);
+}

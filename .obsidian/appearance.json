@@ -1,4 +1,11 @@
 {
-  "cssTheme": "Encore",
-  "textFontFamily": "OpenDyslexic3"
+  "cssTheme": "Vanilla AMOLED Color",
+  "textFontFamily": "OpenDyslexic3",
+  "enabledCssSnippets": [
+    "general-tweaks",
+    "backgrounds",
+    "notebook-backgrounds"
+  ],
+  "theme": "obsidian",
+  "interfaceFontFamily": "JetBrains Mono"
 }

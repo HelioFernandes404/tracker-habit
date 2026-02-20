@@ -1,5 +1,6 @@
 ---
 tags: tracker
+cssclasses:
 ---
 
 # Relatório Mensal
@@ -13,7 +14,8 @@ const HABITS_CONFIG = {
   sono_horas:           { label: "😴 Sono",        threshold: 7 },
   exercicio_min:        { label: "🏃 Exercício",   threshold: 30 },
   alimentacao_saudavel: { label: "🥗 Alimentação", threshold: true },
-  meditacao:            { label: "🧘 Meditação",   threshold: true },
+  oracao_matinal:       { label: "🙏 Oração AM",   threshold: true },
+  oracao_noturna:       { label: "🌙 Oração PM",   threshold: true },
   estudo_min:           { label: "📚 Estudo",      threshold: 30 },
   horas_trabalhadas:    { label: "💼 Trabalho",    threshold: 1 },
   leitura_min:          { label: "📖 Leitura",     threshold: 15 },
@@ -21,7 +23,6 @@ const HABITS_CONFIG = {
   planejamento_feito:   { label: "📋 Planejamento",threshold: true },
   diario_escrito:       { label: "📝 Diário",      threshold: true },
   cama_arrumada:        { label: "🛏️ Cama",       threshold: true },
-  revisao_financeira:   { label: "💰 Finanças",    threshold: true },
 };
 
 // ══════════════════════════════════════════════════════════

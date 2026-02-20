@@ -1,0 +1,187 @@
+/* ═══════════════════════════════════════════════════════════════
+   BACKGROUNDS & DAILY THEMES
+   Adaptado de CyanVoxel's Daily Note Themes v1.0.5
+
+   Uso no frontmatter:
+     cssclasses: [daily, Sunday]    ← tema do dia (automático via Templater)
+     cssclasses: [bg-bege]          ← fundo fixo (para notas não-daily)
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════════════════════════
+   FUNDOS CLAROS - aplica direto nos elementos do Obsidian
+   para sobrescrever qualquer tema (inclusive AMOLED)
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Bege claro */
+.bg-bege .markdown-preview-view,
+.bg-bege .cm-s-obsidian,
+.bg-bege .cm-editor,
+.bg-bege .cm-scroller,
+.bg-bege.markdown-preview-view,
+.bg-bege .markdown-preview-section {
+  background-color: #f5f0e8 !important;
+  color: #2e2e2e !important;
+}
+.bg-bege .metadata-container { background-color: #efe9df !important; color: #2e2e2e !important; }
+.bg-bege .metadata-property { color: #2e2e2e !important; }
+.bg-bege .metadata-input-text-color { color: #2e2e2e !important; }
+.bg-bege { --text-normal: #2e2e2e; --text-muted: #555; --text-faint: #888; }
+
+/* Sépia */
+.bg-sepia .markdown-preview-view,
+.bg-sepia .cm-s-obsidian,
+.bg-sepia .cm-editor,
+.bg-sepia .cm-scroller,
+.bg-sepia.markdown-preview-view,
+.bg-sepia .markdown-preview-section {
+  background-color: #f4ecd8 !important;
+  color: #2e2e2e !important;
+}
+.bg-sepia .metadata-container { background-color: #efe6d0 !important; color: #2e2e2e !important; }
+.bg-sepia { --text-normal: #2e2e2e; --text-muted: #555; --text-faint: #888; }
+
+/* Verde menta */
+.bg-menta .markdown-preview-view,
+.bg-menta .cm-s-obsidian,
+.bg-menta .cm-editor,
+.bg-menta .cm-scroller,
+.bg-menta.markdown-preview-view,
+.bg-menta .markdown-preview-section {
+  background-color: #e8f5e9 !important;
+  color: #2e2e2e !important;
+}
+.bg-menta .metadata-container { background-color: #e0f0e0 !important; color: #2e2e2e !important; }
+.bg-menta { --text-normal: #2e2e2e; --text-muted: #555; --text-faint: #888; }
+
+/* Lavanda */
+.bg-lavanda .markdown-preview-view,
+.bg-lavanda .cm-s-obsidian,
+.bg-lavanda .cm-editor,
+.bg-lavanda .cm-scroller,
+.bg-lavanda.markdown-preview-view,
+.bg-lavanda .markdown-preview-section {
+  background-color: #ede7f6 !important;
+  color: #2e2e2e !important;
+}
+.bg-lavanda .metadata-container { background-color: #e8dff2 !important; color: #2e2e2e !important; }
+.bg-lavanda { --text-normal: #2e2e2e; --text-muted: #555; --text-faint: #888; }
+
+/* Azul papel */
+.bg-azul .markdown-preview-view,
+.bg-azul .cm-s-obsidian,
+.bg-azul .cm-editor,
+.bg-azul .cm-scroller,
+.bg-azul.markdown-preview-view,
+.bg-azul .markdown-preview-section {
+  background-color: #e3f2fd !important;
+  color: #2e2e2e !important;
+}
+.bg-azul .metadata-container { background-color: #ddeef8 !important; color: #2e2e2e !important; }
+.bg-azul { --text-normal: #2e2e2e; --text-muted: #555; --text-faint: #888; }
+
+/* Rosa suave */
+.bg-rosa .markdown-preview-view,
+.bg-rosa .cm-s-obsidian,
+.bg-rosa .cm-editor,
+.bg-rosa .cm-scroller,
+.bg-rosa.markdown-preview-view,
+.bg-rosa .markdown-preview-section {
+  background-color: #fce4ec !important;
+  color: #2e2e2e !important;
+}
+.bg-rosa .metadata-container { background-color: #f9d8e1 !important; color: #2e2e2e !important; }
+.bg-rosa { --text-normal: #2e2e2e; --text-muted: #555; --text-faint: #888; }
+
+
+/* ═══════════════════════════════════════════════════════════════
+   DAILY THEMES - cores por dia da semana (fundo escuro colorido)
+   ═══════════════════════════════════════════════════════════════ */
+
+.daily {
+  --highlight: #ffffff;
+  --primary: #aaaaaa;
+  --dark: #333333;
+}
+
+.daily .markdown-preview-view,
+.daily .cm-s-obsidian,
+.daily .cm-editor,
+.daily .cm-scroller,
+.daily.markdown-preview-view,
+.daily .markdown-preview-section {
+  background-color: var(--dark) !important;
+  color: var(--highlight) !important;
+}
+.daily .metadata-container {
+  background-color: var(--dark) !important;
+  color: var(--highlight) !important;
+}
+.daily .metadata-property,
+.daily .metadata-property-key,
+.daily .metadata-property-value,
+.daily .metadata-input-text-color,
+.daily input {
+  color: var(--highlight) !important;
+}
+.daily {
+  --text-normal: var(--highlight);
+  --text-muted: color-mix(in srgb, var(--highlight) 70%, transparent);
+  --text-faint: color-mix(in srgb, var(--highlight) 50%, transparent);
+  --tag-color: var(--dark);
+  --tag-background: var(--primary);
+  --hr-color: var(--primary);
+  --blockquote-border-color: var(--primary);
+  --interactive-accent: var(--primary);
+  --collapse-icon-color-collapsed: var(--primary);
+  --checkbox-color: var(--primary);
+  --checkbox-marker-color: var(--dark);
+  --checkbox-color-hover: var(--highlight);
+  --checkbox-border-color: var(--highlight);
+  --list-marker-color: var(--highlight);
+  --code-background: black;
+  --code-normal: var(--primary);
+  --background-modifier-border-focus: var(--primary);
+  --background-modifier-border: color-mix(in srgb, var(--highlight) 30%, transparent);
+  --background-modifier-hover: color-mix(in srgb, var(--highlight) 15%, transparent);
+  --callout-default-color: var(--primary);
+}
+
+/* ── CORES POR DIA ── */
+.Sunday    { --highlight: #f39caa; --primary: #f6466f; --dark: #2d0916; }
+.Monday    { --highlight: #fcadaa; --primary: #f65848; --dark: #3c0e0b; }
+.Tuesday   { --highlight: #aedbfa; --primary: #3b87f0; --dark: #070615; }
+.Wednesday { --highlight: #fff3c4; --primary: #ffd63d; --dark: #2c1404; }
+.Thursday  { --highlight: #f7b79b; --primary: #ed6022; --dark: #210b04; }
+.Friday    { --highlight: #e9f9b7; --primary: #92e649; --dark: #192108; }
+.Saturday  { --highlight: #f39caa; --primary: #e22c3c; --dark: #100305; }
+
+/* ── TIPOGRAFIA DAILY ── */
+.daily :is(h1, .HyperMD-header.HyperMD-header-1) {
+  color: var(--primary) !important;
+  text-align: center;
+  font-size: 48px;
+  padding: 0 !important;
+}
+.daily :is(h2, .HyperMD-header.HyperMD-header-2) {
+  color: var(--highlight) !important;
+  font-size: 24px;
+  border-bottom: 1px solid var(--primary);
+  padding-bottom: 0.3em;
+}
+.daily :is(h3, .HyperMD-header.HyperMD-header-3) {
+  color: var(--primary) !important;
+  font-size: 20px;
+}
+.daily :is(a:link, .cm-hmd-internal-link) { color: var(--primary); }
+.daily :is(a:hover, .cm-hmd-internal-link:hover) { color: var(--highlight); }
+.daily p { margin-top: 4px; margin-bottom: 4px; }
+.daily hr { margin-top: 20px !important; margin-bottom: 20px !important; }
+.daily svg { color: color-mix(in srgb, var(--highlight) 60%, transparent); }
+
+/* Callouts no daily theme */
+.daily .callout {
+  background-color: color-mix(in srgb, var(--primary) 10%, var(--dark)) !important;
+  border-color: var(--primary) !important;
+}
+.daily .callout-title { color: var(--primary) !important; }
+.daily .callout-content { color: var(--highlight) !important; }

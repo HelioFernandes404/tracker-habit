@@ -14,7 +14,8 @@ const HABITS_CONFIG = {
   sono_horas:           { label: "😴 Sono",        category: "saude",   threshold: 7,    unit: "h" },
   exercicio_min:        { label: "🏃 Exercício",   category: "saude",   threshold: 30,   unit: "min" },
   alimentacao_saudavel: { label: "🥗 Alimentação", category: "saude",   threshold: true },
-  meditacao:            { label: "🧘 Meditação",   category: "saude",   threshold: true },
+  oracao_matinal:       { label: "🙏 Oração AM",   category: "saude",   threshold: true },
+  oracao_noturna:       { label: "🌙 Oração PM",   category: "saude",   threshold: true },
 
   // Produtividade
   estudo_min:           { label: "📚 Estudo",      category: "prod",    threshold: 30,   unit: "min" },
@@ -26,7 +27,6 @@ const HABITS_CONFIG = {
   // Rotina
   diario_escrito:       { label: "📝 Diário",      category: "rotina",  threshold: true },
   cama_arrumada:        { label: "🛏️ Cama",       category: "rotina",  threshold: true },
-  revisao_financeira:   { label: "💰 Finanças",    category: "rotina",  threshold: true },
 };
 
 // ══════════════════════════════════════════════════════════

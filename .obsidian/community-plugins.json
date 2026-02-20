@@ -1,3 +1,13 @@
 [
-  "dataview"
+  "dataview",
+  "obsidian-charts",
+  "templater-obsidian",
+  "obsidian-excalidraw-plugin",
+  "obsidian-spaced-repetition",
+  "quickadd",
+  "periodic-notes",
+  "keep-the-rhythm",
+  "obsidian-hover-editor",
+  "obsidian-tasks-plugin",
+  "calendar"
 ]
